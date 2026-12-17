@@ -132,3 +132,8 @@ footer{background:#081329;color:#d9d2c4}
   .wrap{padding-left:20px;padding-right:20px}
   .article h1{font-size:42px}
 }
+
+/* anniversary banner */
+.anniv{background:#f2c46d;color:#0b1a3a;text-align:center;font-size:14px;font-weight:800;padding:10px 16px;letter-spacing:.3px}
+.anniv a{color:#0b1a3a;text-decoration:underline}
+.sent{font-size:15px;color:#3d4358;margin:10px 0 0;width:100%}
